@@ -1,0 +1,12 @@
+{
+  "display_name": "持续续写小说 (Auto Novel Writer)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "lhai23195-lang",
+  "version": "1.1.0",
+  "description": "放入小说大纲后通过独立按键启动持续逐章续写：等效于人工点击发送并在用户层级自动附带本章写法（不入聊天记录更省Token）；每次回复或删楼后仅查API回复自动检测写到第几章；支持个人停止词严格隔离拦截。",
+  "homePage": "https://github.com/lhai23195-lang/st-auto-novel-writer"
+}
